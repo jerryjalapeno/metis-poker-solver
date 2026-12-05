@@ -1,0 +1,49 @@
+{
+ "chips_per_bb": 100,
+ "board": "Td9d6h",
+ "starting_pot": 550,
+ "effective_stack": 9750,
+ "oop_range": "AJo:0.4,ATs:0.7,ATo:0.97,A9s,A9o,A8s,A8o,A7s,A7o,A6s,A6o:0.04,A5s:0.05,A5o:0.16,A4s,A4o:0.68,A3s,A2s,KQo:0.29,KJs:0.63,KJo:0.98,KTs:0.65,KTo:0.44,K9s:0.56,K9o:0.92,K8s,K7s:0.99,K6s:0.88,K5s:0.47,K4s,K3s:0.99,K2s,QJs:0.04,QJo:0.82,QTs:0.01,QTo,Q9s,Q8s,Q7s,Q6s,Q5s,Q4s,Q3s,Q2s,JTs:0.5,JTo:0.3,J9s:0.12,J9o,J8s:0.7,J7s:0.01,J6s:0.51,J5s,J4s,J3s:0.42,J2s:0.93,T9o:0.94,T8s:0.01,T7s:0.9,T6s:0.84,99:0.07,98s:0.3,98o:0.22,97s:0.93,96s:0.25,95s:0.77,88:0.16,87s:0.46,87o:0.3,86s,85s,77:0.99,76s:0.53,76o:0.25,75s,74s,66:0.55,65s:0.2,64s,63s,55:0.99,54s,53s,52s,44,43s,33,22",
+ "ip_range": "AA,AKs,AKo,AQs,AQo,AJs,AJo,ATs,ATo,A9s,A9o,A8s,A8o,A7s,A7o,A6s,A6o,A5s,A5o,A4s,A4o,A3s,A3o:0.15,A2s,KK,KQs,KQo,KJs,KJo,KTs,KTo,K9s,K9o,K8s,K8o,K7s,K6s,K5s,K4s,K3s,K2s,QQ,QJs,QJo,QTs,QTo,Q9s,Q9o,Q8s,Q7s,Q6s,Q5s,Q4s,Q3s,Q2s,JJ,JTs,JTo,J9s,J9o,J8s,J7s,J6s,J5s,TT,T9s,T9o,T8s,T8o:0.49,T7s,T6s,99,98s,97s,96s,88,87s,86s,77,76s,75s,66,65s,55,54s,44,33,22",
+ "flop_bet_sizes": {
+  "oop": {
+   "bet": "50%",
+   "raise": "a"
+  },
+  "ip": {
+   "bet": "50%",
+   "raise": "a"
+  }
+ },
+ "turn_bet_sizes": {
+  "oop": {
+   "bet": "75%",
+   "raise": "a"
+  },
+  "ip": {
+   "bet": "75%",
+   "raise": "a"
+  }
+ },
+ "river_bet_sizes": {
+  "oop": {
+   "bet": "75%",
+   "raise": "a"
+  },
+  "ip": {
+   "bet": "75%",
+   "raise": "a"
+  }
+ },
+ "add_allin_threshold": 0.0,
+ "force_allin_threshold": 0.0,
+ "merging_threshold": 0.0,
+ "max_raises": null,
+ "rake_rate": 0.0,
+ "rake_cap": 0.0,
+ "algorithm": "dcfr",
+ "target_exploitability_pct": 0.3,
+ "max_iterations": 5000,
+ "check_every": 10,
+ "storage": "f32"
+}

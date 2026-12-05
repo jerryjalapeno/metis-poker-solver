@@ -1,0 +1,30 @@
+[package]
+name = "poker-engine"
+version = "0.1.0"
+edition = "2021"
+description = "From-scratch GTO poker solver engine (M1: evaluator, CFR core, river solver)"
+license = "UNLICENSED"
+publish = false
+
+[dependencies]
+rayon = "1.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+mimalloc = { version = "0.1", default-features = false, optional = true }
+
+[features]
+default = ["mimalloc"]
+
+[dev-dependencies]
+libc = "0.2"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "thin"
+debug = false
+
+[profile.test]
+opt-level = 3
+
+[workspace]
